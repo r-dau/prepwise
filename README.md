@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/r-dau/prepwise/actions/workflows/ci.yml/badge.svg)
 
-> A portfolio project built to demonstrate Next.js, TypeScript, and AI integration skills — and to solve a real problem I faced during my own job search.
+> A portfolio project built to demonstrate Next.js, TypeScript, AI integration, Docker and CI/CD skills — and to solve a real problem I faced during my own job search.
 
 **Live Demo:** [prepwise-ten-amber.vercel.app](https://prepwise-ten-amber.vercel.app)  
 **Demo Access:** Contact me for the password via [LinkedIn](https://www.linkedin.com/in/richard-dau/)
@@ -172,7 +172,7 @@ A GitHub Actions workflow (`.github/workflows/ci.yml`) runs on every pull reques
 
 ## Author
 
-**Richard Dau** — Junior DevOps Engineer | Software Developer
+**Richard Dau** - Software Developer | Frontend, Full Stack, Cloud & AI
 
 - [GitHub](https://github.com/r-dau)
 - [LinkedIn](https://www.linkedin.com/in/richard-dau/)
